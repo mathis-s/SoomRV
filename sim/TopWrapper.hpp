@@ -66,6 +66,7 @@ public:
   }
 
   void Initial() {
+    top->initial();
 #ifdef TRACE
     top->trace(tfp.get(), 99);
     tfp->open("Top_tb.fst");
