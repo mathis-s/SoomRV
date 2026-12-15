@@ -3,7 +3,7 @@
 #include "sim_header_golden.h"
 
 #include "TopWrapper.hpp"
-#include "aig/AIGContext.h"
+#include "aig/LogicContext.h"
 #include "dyno/FatContext.h"
 #include "hw/HWContext.h"
 #include "hw/HWPrinter.h"
@@ -996,7 +996,7 @@ int main(int argc, char **argv) {
   ctx.add<dyno::MetaDialectContext>();
   ctx.add<dyno::OpDialectContext>();
   ctx.add<dyno::HWDialectContext>();
-  ctx.add<dyno::AIGDialectContext>();
+  ctx.add<dyno::LogicDialectContext>();
   ctx.add<dyno::TypeDialectContext>();
 
   ctx.getCtx<dyno::TypeDialectContext>().baseTypeNames.registerDialect(
