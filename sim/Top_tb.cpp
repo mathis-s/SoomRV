@@ -3,7 +3,7 @@
 #include "sim_header_golden.h"
 
 #include "TopWrapper.hpp"
-#include "aig/LogicContext.h"
+#include "logic/LogicContext.h"
 #include "dyno/FatContext.h"
 #include "hw/HWContext.h"
 #include "hw/HWPrinter.h"
